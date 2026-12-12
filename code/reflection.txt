@@ -1,12 +1,1 @@
-Write your reflection here.
-
-See reflection.md for what makes a good reflection — be specific, use the
-terminology from this assignment (heatmap, violin plot, interactive chart, hover,
-Folium marker, popup, choropleth, GeoJSON, polygon, spatial join,
-point-in-polygon, coordinate reference system, projection, centroid, haversine
-distance, feature engineering, rule-based classification, validation set,
-agreement, anchor, site score), and make it actionable.
-
-Two questions to answer along the way:
-- Why does the "where members live" map point to the wrong place?
-- What can't this data tell you? (Think about the members who live in Clay.)
+I learned a lot about how location data can be used for more than just putting points on a map. At first I was confused about the spatial join and why longitude had to be the x value while latitude was the y value, and I also did not understand why the ZIP centroids had to be projected into a different coordinate reference system before calculating them. The rule based classification was probably the hardest part because I had to use the hour, weekday, haversine distance, and detour together to decide why somebody visited a shop. I learned that a heatmap makes the busy hours easier to notice, while a violin plot shows how the order totals are spread out instead of only showing an average. The choropleth also helped me understand why the map of where members live can point to the wrong place, because Clay has a lot of members but their visits can be anchored to where they work instead. The site score showed that the Carrier Circle area had more useful demand once the work ZIPs, nearby shops, and rivals were included. This data still cannot tell us how many people in Clay are not loyalty members or whether they would actually use a new store, so the result is not a guarantee. I still need more practice choosing cutoffs for a rule based classifier and checking its agreement with a validation set, and my next step would be to test the same features with a few different distance limits and compare how the site ranking changes.
